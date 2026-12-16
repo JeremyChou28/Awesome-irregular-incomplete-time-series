@@ -102,6 +102,7 @@ Irregular time series usually refers to the irregular intervals between observat
 | Arxiv  | Towards Verifiable Agentic Data Science: Solving Irregular TSQA Via Tool-Grounded Reasoning | ![Irregular_time_series](https://img.shields.io/badge/-Irregular-blue) |   ![QuestionAnswering](https://img.shields.io/badge/-QuestionAnswering-cyan)  | [[paper](https://arxiv.org/pdf/2606.15107)] [[code](https://github.com/SanhornC/IRTS-ToolBench)]   |
 | Arxiv  | SEDformer: Event-Synchronous Spiking Transformers for Irregular Telemetry Time Series Forecasting | ![Irregular_time_series](https://img.shields.io/badge/-Irregular-blue) |   ![Forecasting](https://img.shields.io/badge/-Forecasting-red)  | [[paper](https://arxiv.org/pdf/2602.02230)]   |
 | Arxiv  | Analyzing and Improving Diffusion Models for Time-Series Data Imputation: A Proximal Recursion Perspective | ![Incomplete_time_series](https://img.shields.io/badge/-Incomplete-orange) |   ![Imputation](https://img.shields.io/badge/-Imputation-green)  | [[paper](https://arxiv.org/pdf/2602.01182)]   |
+| Zenodo  | Continuous-Time Latent Dynamics for Long-Horizon Chaotic Forecasting under Irregular Sampling | ![Irregular_time_series](https://img.shields.io/badge/-Irregular-blue) |   ![Forecasting](https://img.shields.io/badge/-Forecasting-red)  | [[paper](https://doi.org/10.5281/zenodo.23772387)] [[code](https://github.com/seek-k-nowledge/SynechismCore)]   |
 
 
 ### Year 2025
